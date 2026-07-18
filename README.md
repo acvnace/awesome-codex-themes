@@ -1,6 +1,6 @@
 # Awesome Codex Themes [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/acvnace/awesome-codex-themes/pulls)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-blue.svg)](LICENSE)
 
 > A curated list of themes, skins, galleries, and theming tools for OpenAI Codex.
