@@ -36,6 +36,7 @@ Codex has more than one theming surface. This list keeps them separate so you ca
 ## Galleries
 
 - [CodeDrobe](https://codedrobe.app/) - Cross-platform library of data-only Codex skins with a local desktop manager and one-click restore.
+- [Codex Skin Gallery](https://codex-theme-gallery.howardhua.chatgpt.site/) - Verified skin pack gallery with public-safe previews, downloadable packs, copyable agent install prompts, restore guidance, and open-source pack releases.
 - [Codex Theme](https://codextheme.org/) - Copy-ready light, dark, classic editor, and accessibility themes in both App and CLI formats.
 - [Codex Themes Gallery](https://codex.instantlandingpages.xyz/) - Searchable gallery and editor with more than 1,000 generated App themes and one-click export; [source](https://github.com/samuxbuilds/codex-themes).
 - [CodexThemes](https://codexthemes.ai/) - Curated gallery of downloadable Codex themes and whole-workspace skin references.
